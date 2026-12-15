@@ -1,6 +1,5 @@
 package io.github.ayohee.stardewdelight.register;
 
-import com.google.common.collect.ImmutableMap;
 import io.github.ayohee.stardewdelight.SDBlockStateProperties;
 import io.github.ayohee.stardewdelight.SDTreeGrowers;
 import io.github.ayohee.stardewdelight.StardewDelight;
@@ -11,6 +10,7 @@ import io.github.ayohee.stardewdelight.content.signs.FruitTreeCeilingHangingSign
 import io.github.ayohee.stardewdelight.content.signs.FruitTreeStandingSignBlock;
 import io.github.ayohee.stardewdelight.content.signs.FruitTreeWallHangingSignBlock;
 import io.github.ayohee.stardewdelight.content.signs.FruitTreeWallSignBlock;
+import io.github.ayohee.stardewdelight.content.TeaBushBlock;
 import io.github.ayohee.stardewdelight.register.lib.DeferredBlockItem;
 import net.minecraft.client.renderer.Sheets;
 import net.minecraft.client.resources.model.Material;
@@ -268,13 +268,15 @@ public class SDBlocks {
     );
 
 
-    /*----- FRUIT TREES -----*/
-    public static final DeferredBlockItem<Block> TEA_SAPLING = sapling(
-            "tea_sapling",
-            Block::new,
+    /*----- TEA -----*/
+    public static final DeferredBlock<TeaBushBlock> TEA_BUSH = standardCrop(
+            "tea_bush",
+            TeaBushBlock::new,
             p -> p
     );
 
+
+    /*----- FRUIT TREES -----*/
     public static final DeferredBlockItem<SaplingBlock> APRICOT_SAPLING = sapling(
             "apricot_sapling",
             p -> new SaplingBlock(SDTreeGrowers.APRICOT, p),
@@ -1116,6 +1118,7 @@ public class SDBlocks {
             WoodType type = new WoodType(name, set);
             WoodType.register(type);
 
+            // TODO this needs to happen after Sheets is loaded by the game, we're accidentally initialising it early
             Sheets.SIGN_MATERIALS.put(type, createSignMaterial(type));
             Sheets.HANGING_SIGN_MATERIALS.put(type, createHangingSignMaterial(type));
 

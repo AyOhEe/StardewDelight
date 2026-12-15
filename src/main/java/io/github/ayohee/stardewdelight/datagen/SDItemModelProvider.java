@@ -78,8 +78,9 @@ public class SDItemModelProvider extends ItemModelProvider {
         basicItem(SDItems.PINEAPPLE_SEEDS.get());
         basicItem(SDItems.TARO_TUBER.get());
 
+        basicItem(SDItems.TEA_SAPLING.get());
+
         /*----- FRUIT TREES -----*/
-        blockTexture(SDBlocks.TEA_SAPLING.getItem());
         blockTexture(SDBlocks.APRICOT_SAPLING.getItem());
         blockTexture(SDBlocks.FRUITING_CHERRY_SAPLING.getItem());
         blockTexture(SDBlocks.BANANA_SAPLING.getItem());

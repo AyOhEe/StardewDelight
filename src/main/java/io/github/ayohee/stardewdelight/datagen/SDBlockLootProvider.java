@@ -49,7 +49,6 @@ public class SDBlockLootProvider extends BlockLootSubProvider {
             dropSelf(b.get());
         }
 
-        dropSelf(SDBlocks.TEA_SAPLING.getBlock().get());
         dropSelf(SDBlocks.APRICOT_SAPLING.getBlock().get());
         dropSelf(SDBlocks.FRUITING_CHERRY_SAPLING.getBlock().get());
         dropSelf(SDBlocks.BANANA_SAPLING.getBlock().get());

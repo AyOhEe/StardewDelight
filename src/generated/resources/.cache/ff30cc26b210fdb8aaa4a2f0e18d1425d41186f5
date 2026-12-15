@@ -1,4 +1,4 @@
-// 1.21.1	2026-08-29T22:57:18.162001	Stardew's Delight's BlockStates
+// 1.21.1	2026-12-15T15:12:21.6866825	Stardew's Delight's BlockStates
 7e36ea50d1aab07bc11a6e2594bef7ae2ccc0c47 assets/stardewdelight/blockstates/amaranth_bale.json
 303577e0e9519b54388ba2505f190992b1a65598 assets/stardewdelight/blockstates/amaranth_crop.json
 69a0e1bc4565b96e2b7f58a8f8c4888bd650b4ff assets/stardewdelight/blockstates/amaranth_crop_wild.json
@@ -241,8 +241,8 @@ de7a7919a1639bab3a0fad1bc1e9b0473b13a9ec assets/stardewdelight/blockstates/sweet
 a8b4d79cbee6cf4dece587d051a9cd1fca43fb5c assets/stardewdelight/blockstates/taro_root_crate.json
 82901dfca9a55705aa3eac054cb6d9614fdef860 assets/stardewdelight/blockstates/taro_root_crop.json
 43c142289976863662a40649eee178b8b6242e58 assets/stardewdelight/blockstates/taro_root_crop_wild.json
+292284e78ed08813c649fc45ff5ac12936df47d3 assets/stardewdelight/blockstates/tea_bush.json
 cd5b542faf91b4c5bfcaf1efc01165f466c0f691 assets/stardewdelight/blockstates/tea_crate.json
-02e7dcfa826529149243fb811bf3c8d892930243 assets/stardewdelight/blockstates/tea_sapling.json
 4425d03a2746f7d0581cb82de998343f3fb21ca8 assets/stardewdelight/blockstates/yam_crate.json
 ef6355e22e51198a38ea612d9fed4147ace6a8cb assets/stardewdelight/blockstates/yam_crop.json
 8b7218e298a28694eacd4cc99a6effd0ee8728c5 assets/stardewdelight/blockstates/yam_crop_wild.json
@@ -651,8 +651,8 @@ ce4df323b4ab20083a2848126946a4613985d933 assets/stardewdelight/models/block/summ
 64b839fee676622997e8cd03462956fb39492807 assets/stardewdelight/models/block/taro_root_crate.json
 0e67a6fb86165c60e80bdeb06b6060d2a54ed387 assets/stardewdelight/models/block/taro_root_crop.json
 dca00c3a5023a91d65c8a450596188d5b2dc5a8f assets/stardewdelight/models/block/taro_root_crop_wild.json
+6b50db623c77b97d533c81522897f2aecf4479cb assets/stardewdelight/models/block/tea_bush.json
 a341def17a1811b9e69e6a91225028f137cf8e12 assets/stardewdelight/models/block/tea_crate.json
-400a4e3672bdafa4bb71a556fbeb35033c019851 assets/stardewdelight/models/block/tea_sapling.json
 10d36aca742f7063e586e5d0a736e90008c6e01d assets/stardewdelight/models/block/yam_crate.json
 0cc28b7d2b1d9e0d652653d36364133f8516a4a9 assets/stardewdelight/models/block/yam_crop.json
 9240c5c9fb10f96f88f0ffde8423d39a0188131f assets/stardewdelight/models/block/yam_crop_wild.json

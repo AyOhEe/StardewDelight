@@ -545,7 +545,6 @@ public class SDBlockTagsProvider extends BlockTagsProvider {
 
         /*----- SAPLING TAGS -----*/
         tag(SDTags.BlockTags.FRUIT_TREE_SAPLINGS)
-                .add(SDBlocks.TEA_SAPLING.getBlock().get())
                 .add(SDBlocks.APRICOT_SAPLING.getBlock().get())
                 .add(SDBlocks.FRUITING_CHERRY_SAPLING.getBlock().get())
                 .add(SDBlocks.BANANA_SAPLING.getBlock().get())

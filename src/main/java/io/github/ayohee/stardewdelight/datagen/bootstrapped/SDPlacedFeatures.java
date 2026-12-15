@@ -77,6 +77,8 @@ public class SDPlacedFeatures {
     public static final ResourceKey<PlacedFeature> FAIRY_PATCH = key("fairy_patch");
     public static final ResourceKey<PlacedFeature> FLOWER_PATCH = key("flower_patch");
 
+    public static final ResourceKey<PlacedFeature> TEA_BUSH = key("tea_bush");
+
     public static void bootstrap(BootstrapContext<PlacedFeature> bootstrap) {
         HolderGetter<ConfiguredFeature<?, ?>> configuredFeatures = bootstrap.lookup(Registries.CONFIGURED_FEATURE);
 
@@ -165,6 +167,18 @@ public class SDPlacedFeatures {
         patchGroup(bootstrap, configuredFeatures, WILD_CROPS_WINTER, SDConfiguredFeatures.WILD_CROPS_WINTER);
         patchGroup(bootstrap, configuredFeatures, WILD_CROPS_TROPICAL, SDConfiguredFeatures.WILD_CROPS_TROPICAL);
         patchGroup(bootstrap, configuredFeatures, FLOWER_PATCH, SDConfiguredFeatures.FLOWER_PATCH);
+
+        bootstrap.register(TEA_BUSH, new PlacedFeature(
+                configuredFeatures.getOrThrow(SDConfiguredFeatures.TEA_BUSH_GROWN),
+                List.of(
+                        BlockPredicateFilter.forPredicate(BlockPredicate.wouldSurvive(SDBlocks.TEA_BUSH.get().defaultBlockState(), Vec3i.ZERO)),
+                        new InSquarePlacement(),
+                        SurfaceWaterDepthFilter.forMaxDepth(0),
+                        HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR),
+                        BiomeFilter.biome(),
+                        RarityFilter.onAverageOnceEvery(80)
+                )
+        ));
     }
 
     private static ResourceKey<PlacedFeature> key(String name) {

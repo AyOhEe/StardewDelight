@@ -1,4 +1,4 @@
-// 1.21.1	2026-08-31T21:45:08.6868384	Stardew's Delight's Standard Recipes
+// 1.21.1	2026-12-15T15:22:43.2798867	Stardew's Delight's Standard Recipes
 d12757ad407a60027dbd77cb801dce25d044eb99 data/stardewdelight/advancement/recipes/building_blocks/amaranth_bale_from_amaranth.json
 08a3398bd9a8709dbd18bb1eba60e9bff2d6ad8e data/stardewdelight/advancement/recipes/building_blocks/ancient_fruit_crate_from_ancient_fruit.json
 67c25b65447b601079ecc97ee899e4a885c3b221 data/stardewdelight/advancement/recipes/building_blocks/apple_crate_from_apple.json
@@ -167,6 +167,7 @@ fe08f80812d3645f2340e06a33c4b2772929739d data/stardewdelight/advancement/recipes
 165a191e7b937e8cc8ffa206701285c0a91940c0 data/stardewdelight/advancement/recipes/misc/starter_from_grapes.json
 ea60633d652a6b4edb3700ed9491d7cf818cdc53 data/stardewdelight/advancement/recipes/misc/starter_from_green_bean.json
 8b12cb0e1933e783091e573f68f48b263ce5639d data/stardewdelight/advancement/recipes/misc/starter_from_hops.json
+ca453296a066b33e1bf2e03cc17ee9c51fc95981 data/stardewdelight/advancement/recipes/misc/tea_sapling_from_leaves.json
 83f4bd35c7237ce9973596decf46a57888147627 data/stardewdelight/advancement/recipes/redstone/apple_button.json
 e06b23b5397ee7eb61718fd37512f72036585698 data/stardewdelight/advancement/recipes/redstone/apple_door.json
 3337eb527a11dc0aa520a47132183cd92b5dddfd data/stardewdelight/advancement/recipes/redstone/apple_fence_gate.json
@@ -403,5 +404,6 @@ ae5fd382361daa610058032122652c7b3457bfaf data/stardewdelight/recipe/sugar_pumpki
 351ba2e7503fc3f26eb14c0a37d2213d390f693b data/stardewdelight/recipe/taro_root_from_taro_root_crate.json
 5e49f1594b99b0823b6e1a1ad4b18af479b9441e data/stardewdelight/recipe/tea_crate_from_tea_leaves.json
 58d8fbb0df47b6e8075fbb08203d1fb27fe369dd data/stardewdelight/recipe/tea_leaves_from_tea_crate.json
+9642becee5d1b690fdce379d9ab4cbc8604d0307 data/stardewdelight/recipe/tea_sapling_from_leaves.json
 732388acb93c159811d3a1bf65442a4579bdd8e8 data/stardewdelight/recipe/yam_crate_from_yam.json
 9b448c04a67b3c687bf9951de1a5e34ac192476e data/stardewdelight/recipe/yam_from_yam_crate.json

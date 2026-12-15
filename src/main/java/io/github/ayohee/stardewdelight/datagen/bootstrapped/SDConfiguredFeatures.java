@@ -6,13 +6,13 @@ import net.minecraft.core.HolderGetter;
 import net.minecraft.core.HolderSet;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
-import net.minecraft.data.worldgen.features.FeatureUtils;
 import net.minecraft.data.worldgen.placement.PlacementUtils;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
@@ -27,8 +27,6 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
 import net.minecraft.world.level.levelgen.feature.trunkplacers.StraightTrunkPlacer;
 import net.minecraft.world.level.levelgen.placement.BlockPredicateFilter;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
-
-import java.util.List;
 
 public class SDConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> APRICOT_TREE = key("apricot_tree");
@@ -84,6 +82,9 @@ public class SDConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> SPANGLE_PATCH = key("spangle_patch");
     public static final ResourceKey<ConfiguredFeature<?, ?>> FAIRY_PATCH = key("fairy_patch");
     public static final ResourceKey<ConfiguredFeature<?, ?>> FLOWER_PATCH = key("flower_patch");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TEA_BUSH_GROWING = key("tea_bush_growing");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TEA_BUSH_GROWN = key("tea_bush_grown");
 
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> bootstrap) {
         HolderGetter<PlacedFeature> placedFeatures = bootstrap.lookup(Registries.PLACED_FEATURE);
@@ -311,6 +312,14 @@ public class SDConfiguredFeatures {
                         SDPlacedFeatures.FAIRY_PATCH
                 )
         );
+
+        bootstrap.register(TEA_BUSH_GROWN, new ConfiguredFeature<>(
+                Feature.SIMPLE_BLOCK,
+                new SimpleBlockConfiguration(
+                        BlockStateProvider.simple(SDBlocks.TEA_BUSH.get().defaultBlockState()
+                                .setValue(BlockStateProperties.AGE_4, 4))
+                )
+        ));
     }
 
     private static Block getSDLog(WoodType type) {

@@ -26,6 +26,8 @@ public class SDBiomeModifiers {
     public static final ResourceKey<BiomeModifier> ADD_WILD_CROPS_TROPICAL = key("add_wild_crops_tropical");
     public static final ResourceKey<BiomeModifier> ADD_FLOWER_PATCHES = key("add_flower_patches");
 
+    public static final ResourceKey<BiomeModifier> ADD_TEA_BUSHES = key("add_tea_bushes");
+
     public static void bootstrap(BootstrapContext<BiomeModifier> bootstrap) {
         HolderGetter<Biome> biomes = bootstrap.lookup(Registries.BIOME);
         HolderGetter<PlacedFeature> features = bootstrap.lookup(Registries.PLACED_FEATURE);
@@ -90,6 +92,14 @@ public class SDBiomeModifiers {
                 SDTags.BiomeTags.FLOWER_PATCH_SPAWNS,
                 GenerationStep.Decoration.VEGETAL_DECORATION,
                 SDPlacedFeatures.FLOWER_PATCH
+        );
+
+        addFeatures(
+                ADD_TEA_BUSHES,
+                bootstrap, biomes, features,
+                SDTags.BiomeTags.TEA_BUSH_SPAWNS,
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                SDPlacedFeatures.TEA_BUSH
         );
     }
 

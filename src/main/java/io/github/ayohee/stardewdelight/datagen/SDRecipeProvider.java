@@ -130,6 +130,15 @@ public class SDRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_" + getItemName(SDItems.ANCIENT_SEED), hasItems(SDItems.ANCIENT_SEED))
                 .save(recipeOutput, StardewDelight.modLoc("ancient_seeds_from_ancient_seed"));
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, SDItems.TEA_SAPLING)
+                .pattern(" # ")
+                .pattern("#S#")
+                .pattern(" # ")
+                .define('S', Ingredient.of(ItemTags.SAPLINGS))
+                .define('#', SDItems.TEA_LEAVES)
+                .unlockedBy("has_" + getItemName(SDItems.TEA_LEAVES), hasItems(SDItems.TEA_LEAVES))
+                .save(recipeOutput, StardewDelight.modLoc("tea_sapling_from_leaves"));
+
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, SDItems.SEED_BAG)
                 .pattern("s")
                 .pattern("#")

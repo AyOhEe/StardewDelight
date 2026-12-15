@@ -46,6 +46,11 @@ public class SDBiomeTagsProvider extends BiomeTagsProvider {
         tag(SDTags.BiomeTags.WILD_CROP_SPAWNS_TROPICAL)
                 .addTag(BiomeTags.IS_BEACH);
 
+        tag(SDTags.BiomeTags.TEA_BUSH_SPAWNS)
+                .addTag(BiomeTags.IS_JUNGLE)
+                .addTag(BiomeTags.IS_SAVANNA)
+                .addTag(BiomeTags.IS_HILL)
+                .addTag(BiomeTags.HAS_VILLAGE_PLAINS);
 
         tag(SDTags.BiomeTags.FLOWER_PATCH_SPAWNS)
                 .addTag(BiomeTags.HAS_VILLAGE_PLAINS)

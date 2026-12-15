@@ -5,19 +5,21 @@ go over and ensure all necessary methods are being implemented e.g. pathfinding
 block properties (strength, tool for drops, etc... GO THROUGH AND CHECK)
 item properties (edible crops? etc... GO THROUGH AND CHECK)
 
-
-tea tree
-
-
-FIX SEED BAG
- - do i need to be implementing any packets?
-seed bag scroll selection behaviour
- - might be ContainerComponentManipulators?
-significantly improve seed bag rendering
+replace seed bag with produce bag
+- right click to open
+- 4 rows of 9 slots, up to the item's max stack size
+- only accepts items under #stardewdelight:produce_bag_accepts
+  - seeds
+  - crops
+  - fruits
 
 actual food recipes
  - ingredients from produce
 food effects?
+
+tea bush:
+ - implement block tags
+ - implement item tags
 
 
 seed textures
@@ -36,6 +38,8 @@ effect textures
 reassess bulb crops (sugar pumpkin, powdermelon, pink melon, qi fruit, cauliflower)
  - should likely have different models for growth stages instead of just textures
  - wild variants should have a model, not just cross_cutout
+
+tea bush model
 
 
 FINAL THING: advancements
@@ -141,3 +145,15 @@ IN UPDATES (no particular order:
  - cask
  - fish smoker
  - oil maker
+
+
+8. Placeable food
+
+
+9. Placeable ingredients
+
+
+10. Sprinklers (increased crop growth, doesn't stack)
+ - iron (1.5x growth, 1 block range)
+ - iridium (1.5x growth, 2 block range)
+ - netherite (2x growth, 4 block range)

@@ -313,6 +313,8 @@ public class SDTags {
         public static final TagKey<Biome> WILD_CROP_SPAWNS_WINTER = create("wild_crop_spawns_winter");
         public static final TagKey<Biome> WILD_CROP_SPAWNS_TROPICAL = create("wild_crop_spawns_tropical");
 
+        public static final TagKey<Biome> TEA_BUSH_SPAWNS = create("tea_bush_spawns");
+
         public static final TagKey<Biome> FLOWER_PATCH_SPAWNS = create("flower_patch_spawns");
 
         private static TagKey<Biome> create(String name) {

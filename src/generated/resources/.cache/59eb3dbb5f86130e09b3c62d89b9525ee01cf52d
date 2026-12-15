@@ -1,4 +1,4 @@
-// 1.21.1	2026-08-29T23:32:32.2614176	Loot Tables
+// 1.21.1	2026-12-15T15:12:21.6755027	Loot Tables
 82c9a4c94299267696f7aa54269f15302f31dc25 data/stardewdelight/loot_table/blocks/amaranth_bale.json
 2988ea00bb756ebdc11ce769da2eb9b6291cf08e data/stardewdelight/loot_table/blocks/amaranth_crop.json
 5daad4ced2a37c6099456cf9b88c4ca4798f3dd8 data/stardewdelight/loot_table/blocks/amaranth_crop_wild.json
@@ -242,7 +242,6 @@ fbd1016c1f4dd8f10a24b13d2316ef383c96b42d data/stardewdelight/loot_table/blocks/s
 6ba43e5e482152232761b49ed5ec7dba4433a8cb data/stardewdelight/loot_table/blocks/taro_root_crop.json
 3ec78c880383a0be4e6886110ed0332f02a04e20 data/stardewdelight/loot_table/blocks/taro_root_crop_wild.json
 2fad809bec9c49b76b5867dbc1e74db4a0284b35 data/stardewdelight/loot_table/blocks/tea_crate.json
-653f893c5a3805810c410076c34e1b667c019158 data/stardewdelight/loot_table/blocks/tea_sapling.json
 439e33da6552547a12478a7e779a3a789bebd06f data/stardewdelight/loot_table/blocks/yam_crate.json
 95792856e3a9d7df3eda8f312720f8fbd7130992 data/stardewdelight/loot_table/blocks/yam_crop.json
 830ec08d28450b72efc42a07643e5377ae8c20f0 data/stardewdelight/loot_table/blocks/yam_crop_wild.json

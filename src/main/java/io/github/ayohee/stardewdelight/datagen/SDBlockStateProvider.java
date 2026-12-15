@@ -115,9 +115,10 @@ public class SDBlockStateProvider extends BlockStateProvider {
         new BlockModelPair(SDBlocks.TARO_ROOT_CROP.get(), this::crop)
                 .makeBlockModel();
 
-        /*----- FRUIT TREES -----*/
-        new BlockModelPair(SDBlocks.TEA_SAPLING.getBlock().get(), this::cross_cutout)
+        new BlockModelPair(SDBlocks.TEA_BUSH.get(), this::cross_cutout)
                 .makeBlockModel();
+
+        /*----- FRUIT TREES -----*/
         new BlockModelPair(SDBlocks.APRICOT_SAPLING.getBlock().get(), this::cross_cutout)
                 .makeBlockModel();
         new BlockModelPair(SDBlocks.FRUITING_CHERRY_SAPLING.getBlock().get(), this::cross_cutout)

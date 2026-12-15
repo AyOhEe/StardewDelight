@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#stardewdelight:tea_bush_spawns",
+  "features": "stardewdelight:tea_bush",
+  "step": "vegetal_decoration"
+}

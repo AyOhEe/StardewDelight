@@ -37,6 +37,7 @@
   "block.stardewdelight.sweet_gem_berry_crop": "Sweet Gem Berry",
   "block.stardewdelight.pineapple_crop": "Pineapple",
   "block.stardewdelight.taro_root_crop": "Taro",
+  "block.stardewdelight.tea_bush": "Tea Bush",
 
   "block.stardewdelight.cauliflower_crop_wild": "Wild Cauliflower",
   "block.stardewdelight.coffee_bush_wild": "Wild Coffee Bush",
@@ -68,7 +69,6 @@
   "block.stardewdelight.pineapple_crop_wild": "Wild Pineapple",
   "block.stardewdelight.taro_root_crop_wild": "Wild Taro",
 
-  "block.stardewdelight.tea_sapling": "Tea Sapling",
   "block.stardewdelight.apricot_sapling": "Apricot Sapling",
   "block.stardewdelight.fruiting_cherry_sapling": "Fruiting Cherry Sapling",
   "block.stardewdelight.banana_sapling": "Banana Sapling",
@@ -308,6 +308,7 @@
   "item.stardewdelight.rare_seed": "Rare Seed",
   "item.stardewdelight.pineapple_seeds": "Pineapple Seeds",
   "item.stardewdelight.taro_tuber": "Taro Tuber",
+  "item.stardewdelight.tea_sapling": "Tea Sapling",
 
   "item.stardewdelight.jazz_seeds.tooltip": "Flower seeds: break to harvest when mature",
   "item.stardewdelight.cauliflower_seeds.tooltip": "Crop seeds: break to harvest when mature",

@@ -300,6 +300,13 @@ public class SDItems {
             p -> p
     );
 
+    public static final DeferredItem<Item> TEA_SAPLING = seed(
+            "tea_sapling",
+            SDBlocks.TEA_BUSH,
+            ItemNameBlockItem::new,
+            p -> p
+    );
+
 
 
     /*----- CROP ITEMS -----*/
