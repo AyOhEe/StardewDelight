@@ -1,13 +1,17 @@
 package io.github.ayohee.stardewdelight;
 
 import io.github.ayohee.stardewdelight.register.SDBlockEntityTypes;
+import io.github.ayohee.stardewdelight.register.SDBlocks;
+import net.minecraft.client.renderer.Sheets;
 import net.minecraft.client.renderer.blockentity.HangingSignRenderer;
 import net.minecraft.client.renderer.blockentity.SignRenderer;
 import net.minecraft.client.resources.language.I18n;
+import net.minecraft.client.resources.model.Material;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.state.properties.WoodType;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -23,7 +27,10 @@ import static net.minecraft.ChatFormatting.ITALIC;
 public class SDClient {
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
-        // Yet empty.
+        for (WoodType type : SDBlocks.SDWoodTypes.values()) {
+            Sheets.SIGN_MATERIALS.put(type, Helper.createSignMaterial(type));
+            Sheets.HANGING_SIGN_MATERIALS.put(type, Helper.createHangingSignMaterial(type));
+        }
     }
 
     @SubscribeEvent
@@ -49,6 +56,16 @@ public class SDClient {
         String componentName = "item." + location.getNamespace() + "." + location.getPath() + ".tooltip";
         if (I18n.exists(componentName)) {
             event.getToolTip().add(1, Component.translatable(componentName).withStyle(GRAY));
+        }
+    }
+
+    private static class Helper {
+        public static Material createSignMaterial(WoodType type) {
+            return new Material(Sheets.SIGN_SHEET, StardewDelight.modLoc("entity/signs/" + type.name()));
+        }
+
+        public static Material createHangingSignMaterial(WoodType type) {
+            return new Material(Sheets.SIGN_SHEET, StardewDelight.modLoc("entity/signs/hanging/" + type.name()));
         }
     }
 }

@@ -2,7 +2,6 @@ package io.github.ayohee.stardewdelight.register;
 
 import io.github.ayohee.stardewdelight.SDBlockStateProperties;
 import io.github.ayohee.stardewdelight.SDTreeGrowers;
-import io.github.ayohee.stardewdelight.StardewDelight;
 import io.github.ayohee.stardewdelight.content.FruitTreeLeavesBlock;
 import io.github.ayohee.stardewdelight.content.WildCropBlock;
 import io.github.ayohee.stardewdelight.content.crops.*;
@@ -12,8 +11,6 @@ import io.github.ayohee.stardewdelight.content.signs.FruitTreeWallHangingSignBlo
 import io.github.ayohee.stardewdelight.content.signs.FruitTreeWallSignBlock;
 import io.github.ayohee.stardewdelight.content.TeaBushBlock;
 import io.github.ayohee.stardewdelight.register.lib.DeferredBlockItem;
-import net.minecraft.client.renderer.Sheets;
-import net.minecraft.client.resources.model.Material;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.HangingSignItem;
@@ -1118,19 +1115,7 @@ public class SDBlocks {
             WoodType type = new WoodType(name, set);
             WoodType.register(type);
 
-            // TODO this needs to happen after Sheets is loaded by the game, we're accidentally initialising it early
-            Sheets.SIGN_MATERIALS.put(type, createSignMaterial(type));
-            Sheets.HANGING_SIGN_MATERIALS.put(type, createHangingSignMaterial(type));
-
             return type;
-        }
-
-        private static Material createSignMaterial(WoodType type) {
-            return new Material(Sheets.SIGN_SHEET, StardewDelight.modLoc("entity/signs/" + type.name()));
-        }
-
-        private static Material createHangingSignMaterial(WoodType type) {
-            return new Material(Sheets.SIGN_SHEET, StardewDelight.modLoc("entity/signs/hanging/" + type.name()));
         }
     }
 }
