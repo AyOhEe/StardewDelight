@@ -7,7 +7,7 @@ item properties (edible crops? etc... GO THROUGH AND CHECK)
 
 implement produce bag
 - right click to open
-- 4 rows of 9 slots, up to the item's max stack size
+- 2 rows of 9 slots, up to the item's max stack size
 - only accepts items under #stardewdelight:produce_bag_accepts
   - seeds
   - crops

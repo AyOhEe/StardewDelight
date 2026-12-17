@@ -150,6 +150,7 @@ public class SDTags {
         public static final TagKey<Item> SD_FOODS_VEGETABLE = create("foods/vegetable");
 
         public static final TagKey<Item> SEED_PACKET_OPTIONS = create("seed_packet_options");
+        public static final TagKey<Item> PRODUCE_BAG_ACCEPTS = create("produce_bag_accepts");
 
         public static final TagKey<Item> SD_WILD_CROPS = create("wild_crops");
 

@@ -332,7 +332,15 @@ public class SDItemTagsProvider extends ItemTagsProvider {
                 .add(SDItems.QI_FRUIT.asItem()) // Not a food
                 .add(SDItems.SWEET_GEM_BERRY.asItem()) // Not a food
                 .add(SDItems.PINEAPPLE.asItem())
-                .add(SDItems.TARO_ROOT.asItem());
+                .add(SDItems.TARO_ROOT.asItem())
+                .add(SDItems.TEA_LEAVES.asItem())
+                .add(SDItems.APRICOT.asItem())
+                .add(SDItems.CHERRY.asItem())
+                .add(SDItems.BANANA.asItem())
+                .add(SDItems.MANGO.asItem())
+                .add(SDItems.ORANGE.asItem())
+                .add(SDItems.PEACH.asItem())
+                .add(SDItems.POMEGRANATE.asItem());
 
         tag(Tags.Items.CROPS).addTag(SDTags.ItemTags.SD_CROPS);
 
@@ -510,6 +518,11 @@ public class SDItemTagsProvider extends ItemTagsProvider {
                 .add(Items.MELON_SEEDS)
                 .add(Items.PUMPKIN_SEEDS)
                 .add(Items.BEETROOT_SEEDS);
+
+        /*----- PRODUCE BAG ACCEPTS -----*/
+        tag(SDTags.ItemTags.PRODUCE_BAG_ACCEPTS)
+                .addTag(Tags.Items.CROPS)
+                .addTag(Tags.Items.SEEDS);
 
 
         /*----- WILD CROPS -----*/

@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-15T15:12:21.6639388	Tags for minecraft:item mod id stardewdelight
+// 1.21.1	2026-12-17T10:12:04.8810323	Tags for minecraft:item mod id stardewdelight
 0f6d6729287070b73ada6de6a06339d311aa3dfe data/c/tags/item/animal_foods.json
 c2a1e896205ace70e0412136aef43ebd93a74465 data/c/tags/item/crops.json
 cfe7dfbd3aecaab8a2f5310a0e0c03678910584d data/c/tags/item/crops/amaranth.json
@@ -162,7 +162,7 @@ fd4f55aee07c0f5e8ce08ccf54a01596bf542679 data/minecraft/tags/item/wooden_trapdoo
 d56ae03fe53109713b014b7e94136933b1e08a4e data/stardewdelight/tags/item/apple_logs.json
 827a48481a279f03cbd0e295e617fdbcb953b306 data/stardewdelight/tags/item/apricot_logs.json
 60b1097875f6cee737be3f0ac44308d39514d730 data/stardewdelight/tags/item/banana_logs.json
-804805763bbbd6f7dcba82ec5d3cffc548034a1c data/stardewdelight/tags/item/crops.json
+0a8bc32b6de943c3bc68be7888d46a9c8f039938 data/stardewdelight/tags/item/crops.json
 18833c3e55940c2c150ab03b3233027652cbff23 data/stardewdelight/tags/item/foods.json
 1b69b337216b89aa605dde4fc25367550c7b568f data/stardewdelight/tags/item/foods/berry.json
 8e6c628fbb03da70c602b732242f1051e1fe1379 data/stardewdelight/tags/item/foods/fruit.json
@@ -188,6 +188,7 @@ c66370af1f34d91af1bbfe57d71d44e3c3d4a93a data/stardewdelight/tags/item/fruit_tre
 c274514f6c784d5394d49ff84b6b442710ee88db data/stardewdelight/tags/item/orange_logs.json
 db32828fec5053d41c67b8ee63e9e73cf4702eb8 data/stardewdelight/tags/item/peach_logs.json
 4d8c347bd350d2ac705a2bd90c66510ba63ffc8b data/stardewdelight/tags/item/pomegrate_logs.json
+fe75728a1c6f4dc09afb7b2594d2aa12bbf6e2b5 data/stardewdelight/tags/item/produce_bag_accepts.json
 0fdd72dbaf8c9fde81182634a9f6d58d6553324e data/stardewdelight/tags/item/seeds.json
 fb1f6587156439477cbf01f89b52ab2c6c81fdf1 data/stardewdelight/tags/item/seed_packet_options.json
 a6fea7df15c2374a9618431fcd806aa462d32f08 data/stardewdelight/tags/item/small_flowers.json
