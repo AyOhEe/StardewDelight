@@ -5,14 +5,20 @@ go over and ensure all necessary methods are being implemented e.g. pathfinding
 block properties (strength, tool for drops, etc... GO THROUGH AND CHECK)
 item properties (edible crops? etc... GO THROUGH AND CHECK)
 
+ingredients from produce
 actual food recipes
- - ingredients from produce
-food effects?
+
+food effects
+ - conceptualise
+ - implement
 
 tea bush:
  - implement block tags
  - implement item tags
 
+
+
+improve worldgen, reassess after above have been addressed
 
 seed textures
 better crop textures
