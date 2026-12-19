@@ -2,9 +2,11 @@ package io.github.ayohee.stardewdelight.register;
 
 import io.github.ayohee.stardewdelight.content.DoubleHighNamedBlockItem;
 import io.github.ayohee.stardewdelight.content.SeedPacketItem;
+import io.github.ayohee.stardewdelight.content.producebag.ProduceBagItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemNameBlockItem;
+import net.minecraft.world.item.component.ItemContainerContents;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -29,6 +31,13 @@ public class SDItems {
     public static final DeferredItem<Item> ANCIENT_SEED = item(
             "ancient_seed",
             Item::new
+    );
+
+    public static final DeferredItem<ProduceBagItem> PRODUCE_BAG = item(
+            "produce_bag",
+            ProduceBagItem::new,
+            p -> p.component(SDDataComponents.PRODUCE_BAG_CONTENTS, ItemContainerContents.EMPTY)
+                    .stacksTo(1)
     );
 
 

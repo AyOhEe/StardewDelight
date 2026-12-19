@@ -1,6 +1,10 @@
 {
   "values": [
     "#c:crops",
-    "#c:seeds"
+    "#c:seeds",
+    "#minecraft:saplings",
+    "#c:foods/fruit",
+    "#c:foods/berry",
+    "#c:foods/vegetable"
   ]
 }

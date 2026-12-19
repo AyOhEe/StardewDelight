@@ -1,7 +1,9 @@
 package io.github.ayohee.stardewdelight;
 
+import io.github.ayohee.stardewdelight.content.producebag.ProduceBagScreen;
 import io.github.ayohee.stardewdelight.register.SDBlockEntityTypes;
 import io.github.ayohee.stardewdelight.register.SDBlocks;
+import io.github.ayohee.stardewdelight.register.SDMenus;
 import net.minecraft.client.renderer.Sheets;
 import net.minecraft.client.renderer.blockentity.HangingSignRenderer;
 import net.minecraft.client.renderer.blockentity.SignRenderer;
@@ -17,6 +19,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
 
 import static io.github.ayohee.stardewdelight.StardewDelight.MODID;
@@ -27,16 +30,23 @@ import static net.minecraft.ChatFormatting.ITALIC;
 public class SDClient {
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
-        for (WoodType type : SDBlocks.SDWoodTypes.values()) {
-            Sheets.SIGN_MATERIALS.put(type, Helper.createSignMaterial(type));
-            Sheets.HANGING_SIGN_MATERIALS.put(type, Helper.createHangingSignMaterial(type));
-        }
+        event.enqueueWork(() -> {
+            for (WoodType type : SDBlocks.SDWoodTypes.values()) {
+                Sheets.SIGN_MATERIALS.put(type, Helper.createSignMaterial(type));
+                Sheets.HANGING_SIGN_MATERIALS.put(type, Helper.createHangingSignMaterial(type));
+            }
+        });
     }
 
     @SubscribeEvent
     public static void registerEntityRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerBlockEntityRenderer(SDBlockEntityTypes.SIGN.get(), SignRenderer::new);
         event.registerBlockEntityRenderer(SDBlockEntityTypes.HANGING_SIGN.get(), HangingSignRenderer::new);
+    }
+
+    @SubscribeEvent
+    public static void registerScreens(RegisterMenuScreensEvent event) {
+        event.register(SDMenus.PRODUCE_BAG_MENU.get(), ProduceBagScreen::new);
     }
 
     @SubscribeEvent

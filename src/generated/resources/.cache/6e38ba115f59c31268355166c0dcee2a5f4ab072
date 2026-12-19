@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-16T14:40:12.9069152	Stardew's Delight's ItemTags Models
+// 1.21.1	2026-12-18T17:03:59.692105	Stardew's Delight's ItemTags Models
 c80c5cd3050be4cc5222f1ee05061d40a56c0f9d assets/stardewdelight/models/item/amaranth.json
 0ad7f1d7b854bc9ce8dd6fd4462b9c08cd65e82e assets/stardewdelight/models/item/amaranth_crop_wild.json
 c72b6390f795d02ac9d77eeb6e957b79d2c76b8a assets/stardewdelight/models/item/amaranth_seeds.json
@@ -182,6 +182,7 @@ d2a2cc387ebaa8c9e42b7114033db8658030d860 assets/stardewdelight/models/item/pomeg
 4457c28cfae2c015e90f6c24f860532a30a0675e assets/stardewdelight/models/item/powdermelon.json
 e1d35a6ddcbb059221a41150f04d818a0e72b7a5 assets/stardewdelight/models/item/powdermelon_crop_wild.json
 17cd084181b887fa6fe3b8a16325c72b913920d3 assets/stardewdelight/models/item/powdermelon_seeds.json
+e2e3197de81ab0de8f887e06f38944bca4b75182 assets/stardewdelight/models/item/produce_bag.json
 0d8a507892a994215995b4823910cb9bc74eaee2 assets/stardewdelight/models/item/qi_bean.json
 38aa17e62c1d3aff245e35418227a052416bcb87 assets/stardewdelight/models/item/qi_fruit.json
 e87c06fe4c3f124a5c67c569be905bcfe411231d assets/stardewdelight/models/item/radish.json

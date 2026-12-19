@@ -187,7 +187,9 @@ public class SDItemTagsProvider extends ItemTagsProvider {
         /*----- SAPLING TAGS -----*/
         copy(SDTags.BlockTags.FRUIT_TREE_SAPLINGS, SDTags.ItemTags.FRUIT_TREE_SAPLINGS);
 
-        tag(ItemTags.SAPLINGS).addTag(SDTags.ItemTags.FRUIT_TREE_SAPLINGS);
+        tag(ItemTags.SAPLINGS)
+                .addTag(SDTags.ItemTags.FRUIT_TREE_SAPLINGS)
+                .add(SDItems.TEA_SAPLING.get());
 
 
         /*----- FLOWER ITEM TAGS -----*/
@@ -522,7 +524,11 @@ public class SDItemTagsProvider extends ItemTagsProvider {
         /*----- PRODUCE BAG ACCEPTS -----*/
         tag(SDTags.ItemTags.PRODUCE_BAG_ACCEPTS)
                 .addTag(Tags.Items.CROPS)
-                .addTag(Tags.Items.SEEDS);
+                .addTag(Tags.Items.SEEDS)
+                .addTag(ItemTags.SAPLINGS)
+                .addTag(Tags.Items.FOODS_FRUIT)
+                .addTag(Tags.Items.FOODS_BERRY)
+                .addTag(Tags.Items.FOODS_VEGETABLE);
 
 
         /*----- WILD CROPS -----*/

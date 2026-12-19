@@ -23,6 +23,7 @@ public class StardewDelight {
         SDTabs.register();
         SDItems.register();
         SDBlocks.register();
+        SDMenus.register();
         SDBlockEntityTypes.register();
         SDDataComponents.register();
         SDTags.init();

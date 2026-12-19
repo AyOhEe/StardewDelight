@@ -394,6 +394,8 @@
 
   "item.stardewdelight.seed_packet": "Seed Packet",
   "item.stardewdelight.ancient_seed": "Ancient Seed",
+  "item.stardewdelight.produce_bag": "Produce Bag",
+  "item.stardewdelight.produce_bag.tooltip": "Holds 18 stacks of seeds, crops, saplings, and/or fruits",
 
   "item.stardewdelight.ancient_seed.tooltip_italic": "By all appearances it's long since dead..."
 }

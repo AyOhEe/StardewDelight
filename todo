@@ -5,14 +5,6 @@ go over and ensure all necessary methods are being implemented e.g. pathfinding
 block properties (strength, tool for drops, etc... GO THROUGH AND CHECK)
 item properties (edible crops? etc... GO THROUGH AND CHECK)
 
-implement produce bag
-- right click to open
-- 2 rows of 9 slots, up to the item's max stack size
-- only accepts items under #stardewdelight:produce_bag_accepts
-  - seeds
-  - crops
-  - fruits
-
 actual food recipes
  - ingredients from produce
 food effects?

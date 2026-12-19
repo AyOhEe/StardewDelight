@@ -138,6 +138,16 @@ public class SDRecipeProvider extends RecipeProvider {
                 .define('#', SDItems.TEA_LEAVES)
                 .unlockedBy("has_" + getItemName(SDItems.TEA_LEAVES), hasItems(SDItems.TEA_LEAVES))
                 .save(recipeOutput, StardewDelight.modLoc("tea_sapling_from_leaves"));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, SDItems.PRODUCE_BAG)
+                .pattern(" s ")
+                .pattern("#C#")
+                .pattern("###")
+                .define('s', Items.STRING)
+                .define('C', Items.CHEST)
+                .define('#', Items.LEATHER)
+                .unlockedBy("has_any_seed", has(Tags.Items.SEEDS))
+                .save(recipeOutput, StardewDelight.modLoc("produce_bag_craft"));
     }
 
     private static void modNineBlockStorageRecipes(RecipeOutput output, RecipeCategory breakingCategory, ItemLike item, RecipeCategory compactingCategory, ItemLike compacted) {

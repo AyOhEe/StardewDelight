@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-17T10:12:04.8810323	Tags for minecraft:item mod id stardewdelight
+// 1.21.1	2026-12-19T23:17:09.6830409	Tags for minecraft:item mod id stardewdelight
 0f6d6729287070b73ada6de6a06339d311aa3dfe data/c/tags/item/animal_foods.json
 c2a1e896205ace70e0412136aef43ebd93a74465 data/c/tags/item/crops.json
 cfe7dfbd3aecaab8a2f5310a0e0c03678910584d data/c/tags/item/crops/amaranth.json
@@ -144,7 +144,7 @@ cc5056244c688007056e73a5c8de05e33d68d798 data/minecraft/tags/item/hanging_signs.
 a5fdb4bc7621221974c67a9fbd5c967d14c4d059 data/minecraft/tags/item/logs.json
 a5fdb4bc7621221974c67a9fbd5c967d14c4d059 data/minecraft/tags/item/logs_that_burn.json
 0e1c51caddbafde467b62d784de73f62788f3f4d data/minecraft/tags/item/planks.json
-7f7f2560f088f194633b74a83ed172cb0743e487 data/minecraft/tags/item/saplings.json
+2e8bbad8c87c2eaafb21782dfd76346edb714e39 data/minecraft/tags/item/saplings.json
 ea1843c7161929e70d278384be0d37488ad86c0c data/minecraft/tags/item/signs.json
 177e71f6a2f27a7ac09bd770c61c623b4aa1cd15 data/minecraft/tags/item/slabs.json
 7f40dfac702a84bfc2b00ca03744f3c072e8dcfc data/minecraft/tags/item/small_flowers.json
@@ -188,7 +188,7 @@ c66370af1f34d91af1bbfe57d71d44e3c3d4a93a data/stardewdelight/tags/item/fruit_tre
 c274514f6c784d5394d49ff84b6b442710ee88db data/stardewdelight/tags/item/orange_logs.json
 db32828fec5053d41c67b8ee63e9e73cf4702eb8 data/stardewdelight/tags/item/peach_logs.json
 4d8c347bd350d2ac705a2bd90c66510ba63ffc8b data/stardewdelight/tags/item/pomegrate_logs.json
-fe75728a1c6f4dc09afb7b2594d2aa12bbf6e2b5 data/stardewdelight/tags/item/produce_bag_accepts.json
+10fad3e60cf5d7ee41642273e3b58bf2323c988f data/stardewdelight/tags/item/produce_bag_accepts.json
 0fdd72dbaf8c9fde81182634a9f6d58d6553324e data/stardewdelight/tags/item/seeds.json
 fb1f6587156439477cbf01f89b52ab2c6c81fdf1 data/stardewdelight/tags/item/seed_packet_options.json
 a6fea7df15c2374a9618431fcd806aa462d32f08 data/stardewdelight/tags/item/small_flowers.json
