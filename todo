@@ -7,10 +7,19 @@ item properties (edible crops? etc... GO THROUGH AND CHECK)
 
 ingredients from produce
 actual food recipes
+some foods should apply vanilla effects such as:
+ - strength
+ - resistance
+ - speed
+ - fire resistance (peppers)
 
 food effects
- - conceptualise
- - implement
+ - Garlic: reduces nearby mob spawns
+ - Monster musk: increases nearby mob spawns
+ - Magnetism: increases item pickup range
+ - Immunity: immune to all effects, good or bad
+ - Tipsy: slowed, but stronger
+ - most should last a while to prevent having to carry a bunch of different foods with you
 
 tea bush:
  - implement block tags
