@@ -465,7 +465,6 @@ public class SDItemTagsProvider extends ItemTagsProvider {
         tag(SDTags.ItemTags.FOOD_TARO_ROOT).add(SDItems.TARO_ROOT.asItem());
         tag(SDTags.ItemTags.FOOD_TARO).add(SDItems.TARO_ROOT.asItem());
 
-        tag(SDTags.ItemTags.FOOD_TEA).add(SDItems.TEA_LEAVES.asItem());
         tag(SDTags.ItemTags.FOOD_APRICOT).add(SDItems.APRICOT.asItem());
         tag(SDTags.ItemTags.FOOD_CHERRY).add(SDItems.CHERRY.asItem());
         tag(SDTags.ItemTags.FOOD_BANANA).add(SDItems.BANANA.asItem());

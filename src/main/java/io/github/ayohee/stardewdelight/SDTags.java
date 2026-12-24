@@ -230,7 +230,6 @@ public class SDTags {
         public static final TagKey<Item> FOOD_TARO_ROOT = common("foods/taro_root");
         public static final TagKey<Item> FOOD_TARO = common("foods/taro");
 
-        public static final TagKey<Item> FOOD_TEA = common("foods/tea");
         public static final TagKey<Item> FOOD_APRICOT = common("foods/apricot");
         public static final TagKey<Item> FOOD_CHERRY = common("foods/cherry");
         public static final TagKey<Item> FOOD_BANANA = common("foods/banana");

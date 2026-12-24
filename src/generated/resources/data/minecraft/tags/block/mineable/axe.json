@@ -61,6 +61,8 @@
     "stardewdelight:peach_crate",
     "stardewdelight:apple_crate",
     "stardewdelight:pomegranate_crate",
-    "#stardewdelight:fruit_tree_saplings"
+    "#stardewdelight:fruit_tree_saplings",
+    "#stardewdelight:crops",
+    "stardewdelight:tea_bush"
   ]
 }

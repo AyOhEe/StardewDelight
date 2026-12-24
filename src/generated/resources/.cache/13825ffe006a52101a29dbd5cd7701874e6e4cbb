@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-19T23:17:09.6830409	Tags for minecraft:item mod id stardewdelight
+// 1.21.1	2026-12-24T23:29:51.8962094	Tags for minecraft:item mod id stardewdelight
 0f6d6729287070b73ada6de6a06339d311aa3dfe data/c/tags/item/animal_foods.json
 c2a1e896205ace70e0412136aef43ebd93a74465 data/c/tags/item/crops.json
 cfe7dfbd3aecaab8a2f5310a0e0c03678910584d data/c/tags/item/crops/amaranth.json
@@ -82,7 +82,6 @@ dccc4e55105bb4c2b166f4e1058814246a7b0bf2 data/c/tags/item/foods/starfruit.json
 e91a81bf67fef5ad9932993a7ed2edf1a15d7eaa data/c/tags/item/foods/strawberry.json
 5a804f4642aa5b79432c4eea7423778f911efc09 data/c/tags/item/foods/taro.json
 5a804f4642aa5b79432c4eea7423778f911efc09 data/c/tags/item/foods/taro_root.json
-729e4e9c55394c049af13f349f442e219ee207a8 data/c/tags/item/foods/tea.json
 bab73017c9b721d99f7517526544a2b7db4c4ca6 data/c/tags/item/foods/vegetable.json
 c651be0f80c3332beb1cc86e606fd7d58929947a data/c/tags/item/foods/yam.json
 089f3fb6a4f2aea3626c50b543b82c4e168496b2 data/c/tags/item/seeds.json

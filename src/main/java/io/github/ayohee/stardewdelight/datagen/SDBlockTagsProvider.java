@@ -622,6 +622,7 @@ public class SDBlockTagsProvider extends BlockTagsProvider {
         tag(BlockTags.BEE_GROWABLES).addTag(SDTags.BlockTags.CROPS);
         tag(BlockTags.MAINTAINS_FARMLAND).addTag(SDTags.BlockTags.CROPS);
         tag(BlockTags.CROPS).addTag(SDTags.BlockTags.CROPS);
+        tag(BlockTags.MINEABLE_WITH_AXE).addTag(SDTags.BlockTags.CROPS);
 
 
         /*----- WILD CROPS -----*/
@@ -662,5 +663,10 @@ public class SDBlockTagsProvider extends BlockTagsProvider {
         tag(BlockTags.ENDERMAN_HOLDABLE).addTag(SDTags.BlockTags.SD_WILD_CROPS);
         tag(BlockTags.SMALL_FLOWERS).addTag(SDTags.BlockTags.SD_WILD_CROPS);
         tag(ModTags.WILD_CROPS).addTag(SDTags.BlockTags.SD_WILD_CROPS);
+
+
+        tag(BlockTags.SWORD_EFFICIENT).add(SDBlocks.TEA_BUSH.get());
+        tag(BlockTags.BEE_GROWABLES).add(SDBlocks.TEA_BUSH.get());
+        tag(BlockTags.MINEABLE_WITH_AXE).add(SDBlocks.TEA_BUSH.get());
     }
 }
