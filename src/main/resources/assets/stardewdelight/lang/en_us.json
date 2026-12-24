@@ -397,5 +397,11 @@
   "item.stardewdelight.produce_bag": "Produce Bag",
   "item.stardewdelight.produce_bag.tooltip": "Holds 18 stacks of seeds, crops, saplings, and/or fruits",
 
-  "item.stardewdelight.ancient_seed.tooltip_italic": "By all appearances it's long since dead..."
+  "item.stardewdelight.ancient_seed.tooltip_italic": "By all appearances it's long since dead...",
+
+  "effect.stardewdelight.garlic": "Garlic",
+  "effect.stardewdelight.monster_musk": "Monster Musk",
+  "effect.stardewdelight.magnetism": "Magnetism",
+  "effect.stardewdelight.immunity": "Immunity",
+  "effect.stardewdelight.tipsy": "Tipsy"
 }

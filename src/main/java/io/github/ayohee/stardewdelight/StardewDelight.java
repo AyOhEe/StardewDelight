@@ -26,6 +26,7 @@ public class StardewDelight {
         SDMenus.register();
         SDBlockEntityTypes.register();
         SDDataComponents.register();
+        SDMobEffects.register();
         SDTags.init();
 
         SDRegistries.register(modEventBus);
