@@ -1,5 +1,4 @@
 proper blockstate definitions per crop age
-block shapes, once textures are done.
 placement and break sounds
 go over and ensure all necessary methods are being implemented e.g. pathfinding
 block properties (strength, tool for drops, etc... GO THROUGH AND CHECK)
@@ -20,10 +19,6 @@ food effects
  - Immunity: immune to all effects, good or bad
  - Tipsy: slowed, but stronger
  - most should last a while to prevent having to carry a bunch of different foods with you
-
-tea bush:
- - implement block tags
- - implement item tags
 
 
 
@@ -47,6 +42,8 @@ reassess bulb crops (sugar pumpkin, powdermelon, pink melon, qi fruit, cauliflow
  - wild variants should have a model, not just cross_cutout
 
 tea bush model
+
+block shapes, once textures and models are done.
 
 
 FINAL THING: advancements
