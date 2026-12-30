@@ -6,20 +6,21 @@ item properties (edible crops? etc... GO THROUGH AND CHECK)
 
 ingredients from produce
 actual food recipes
-some foods should apply vanilla effects such as:
+some foods should apply effects such as:
  - strength
  - resistance
  - speed
  - fire resistance (peppers)
+ - other vanilla effects?
+ - any (all, overall) effects added by farmer's delight
+ - any (all, overall) effects added by stardew's delight
+ - immunity should last a while as a downside. whatever effects you start with must last you the full period of immunity
+ - utility effects (garlic, monster musk, magnetism) should last a while to prevent having to carry a bunch
+   of different foods with you and ending up too full to even eat them
 
-food effects
+remaining food effects
  - Garlic: reduces nearby mob spawns
  - Monster musk: increases nearby mob spawns
- - Magnetism: increases item pickup range
- - Immunity: immune to all effects, good or bad
- - Tipsy: slowed, but stronger
- - most should last a while to prevent having to carry a bunch of different foods with you
-
 
 
 improve worldgen, reassess after above have been addressed
